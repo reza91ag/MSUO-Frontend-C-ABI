@@ -1,0 +1,17 @@
+{
+  "App": {
+    "Name": "MyApplication",
+    "Package": "",
+    "Version": "1.0.0",
+    "LicenseKey": "",
+    "Port": 6000,
+    "Network-to-Edge": {
+      "Provider": {
+        "Cloudflare": {
+          "Token": ""
+        }
+      },
+      "Enabled": false
+    }
+  }
+}
